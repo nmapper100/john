@@ -1,0 +1,44 @@
+sudo apt install john zip unzip -y
+version
+john --list=build-info
+formats
+john --list=formats
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+echo "This is my cybersecurity lab file" > secret.txt
+zip -e secert.zip secret.txt
+
+zip2john secret.zip > hash.txt
+john --wordlist=/usr/share/wordlists/rockyou.txt hash.txt
+john --show hash.txt
+
+
+
+unzip secret.zip
